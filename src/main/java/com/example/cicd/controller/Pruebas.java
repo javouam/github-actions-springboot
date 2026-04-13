@@ -18,4 +18,10 @@ public class Pruebas {
 		return "Esto es una prueba de CI/CD";
 	}
 
+	
+	@GetMapping("/saludos")
+	public String saludos() {
+		return "Saludos desde prueba de CI/CD";
+	}
+
 }
